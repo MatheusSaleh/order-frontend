@@ -7,7 +7,7 @@ COPY . .
 RUN npm run build
 
 # Imagem minima: Alpine atualizado + nginx do repositorio oficial do Alpine, sem root (porta 8080)
-FROM alpine:3.24
+FROM alpine:3.25
 RUN apk upgrade --no-cache \
  && apk add --no-cache nginx \
  && rm -f /etc/nginx/http.d/default.conf
